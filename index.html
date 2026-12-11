@@ -368,7 +368,7 @@ section{padding:84px 6vw;position:relative;overflow:hidden}
       <div>
         <span class="label">★ LEVEL 23 · CHAPTER RASHEEDAH ★</span>
         <h2 class="cut" data-t="LEVEL 23&#10;UNLOCKED!">LEVEL 23 UNLOCKED!</h2>
-        <p>A personal digital scrapbook celebrating Rasheedah’s life, personality, growth, and every chapter that brought you here.</p>
+        <p>A personal digital scrapbook I made celebrating your life, personality, growth, and every chapter that brought you here.</p>
         <div style="margin-top:18px"><span class="note">twenty-three years of becoming ✦</span></div>
       </div>
     </div>
@@ -379,7 +379,7 @@ section{padding:84px 6vw;position:relative;overflow:hidden}
     <div class="container">
       <div class="tag">CHAPTER 01 · THE COUNTDOWN</div>
       <h2 class="cut" data-t="Rasheedah is&#10;turning 23!">Rasheedah is turning 23!</h2>
-      <p class="count-sub">A special day deserves a special countdown. Something tells us the world should probably slow down a little for this one.</p>
+      <p class="count-sub">A special day deserves a special countdown. Something tells me the world should probably slow down a little for this one.</p>
 
       <div class="crt">
         <small>● BIRTHDAY PROGRAM RUNNING_</small>
@@ -410,7 +410,7 @@ section{padding:84px 6vw;position:relative;overflow:hidden}
           <div class="lockdown-copy">
             <p class="lockdown-lead">All roads lead to Rasheedah today.</p>
             <p>Normal programming has been suspended. Important meetings can wait. Emails can wait. Whatever you were doing can wait.</p>
-            <p>It’s Rasheedah’s birthday, and we have a journey to take.</p>
+            <p>It’s your birthday, and I have a little journey for you to take.</p>
           </div>
           <a class="btn" href="#childhood" id="proceedBtn">Proceed to the good stuff →</a>
         </div>
@@ -425,7 +425,7 @@ section{padding:84px 6vw;position:relative;overflow:hidden}
         <div class="tag">CHAPTER 03 · DIGITAL PHOTO ALBUM</div>
         <h2 class="cut" data-t="Before the world&#10;knew her…">Before the world knew her…</h2>
         <div class="story-copy">
-          <p>A little girl with an entire lifetime ahead of her. And somehow, all these years later, she’s becoming someone her younger self would be so proud of.</p>
+          <p>A little girl with an entire lifetime ahead of you. And somehow, all these years later, you’re becoming someone your younger self would be so proud of.</p>
           <p>A little look at where it all began.</p>
         </div>
       </div>
@@ -446,7 +446,7 @@ section{padding:84px 6vw;position:relative;overflow:hidden}
       <div class="section-head">
         <div class="tag">CHAPTER 04 · THE PERSON YOU ARE</div>
         <h2 class="cut" data-t="Amazing things&#10;about Rasheedah.">Amazing things about Rasheedah.</h2>
-        <p class="story-copy">There is so much to love about this girl, and honestly, where do we even begin?</p>
+        <p class="story-copy">There is so much to love about you, and honestly, where do I even begin?</p>
       </div>
 
       <div class="amazing-grid">
@@ -631,7 +631,7 @@ cuts();
 document.querySelectorAll('.cut').forEach(e=>e.addEventListener('mouseenter',()=>cutout(e)));
 
 // Ticker
-const msgs=['★ LEVEL 23: RASHEEDAH’S CHAPTER','✦ TWENTY-THREE YEARS OF BECOMING','♥ A DIGITAL SCRAPBOOK FOR YOU','★ FOUNDER OF SANAD FOUNDATION','✦ CREATIVE & SOFTWARE ENGINEER'].join('   ');
+const msgs=['★ LEVEL 23: RASHEEDAH’S CHAPTER','✦ TWENTY-THREE YEARS OF BECOMING','♥ A LITTLE SCRAPBOOK I MADE FOR YOU','★ FOUNDER OF SANAD FOUNDATION','✦ CREATIVE & SOFTWARE ENGINEER'].join('   ');
 $('#tk').textContent=(msgs+'   ').repeat(6);
 
 // Sound effects (Web Audio API)
@@ -748,7 +748,7 @@ function tick(){
   const diff=target-Date.now();
   if(diff<=0){
     ['d','h','m','s'].forEach(i=>$('#'+i).textContent='00');
-    $('#cdmsg').textContent='● IT IS HER BIRTHDAY. LEVEL 23 ACHIEVED.';
+    $('#cdmsg').textContent='● IT IS YOUR BIRTHDAY. LEVEL 23 ACHIEVED.';
     return;
   }
   const s=Math.floor(diff/1000);
@@ -907,7 +907,7 @@ function renderWishStage(){
       <div class="wish-done">
         <div class="tag">ALL WISHES UNWRAPPED ★</div>
         <h3>YOU KNOW YOUR PEOPLE! ❤️</h3>
-        <p>That’s a whole lot of love in one place. And trust us, there are more people rooting for you than you know.</p>
+        <p>That’s a whole lot of love in one place. And trust me, there are more people rooting for you than you know.</p>
         <a class="btn" href="#final">Continue to the final note →</a>
       </div>
     `;
